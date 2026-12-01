@@ -1232,12 +1232,12 @@
       "tier": "major",
       "repeat": false,
       "person": "p-default",
-      "status": "active",
+      "status": "completed",
       "progress": 100,
       "cycles": 0,
       "createdAt": "2026-09-01T23:51:12.198Z",
-      "completedAt": null,
-      "lastUpdatedAt": "2026-12-01T22:47:04.267Z",
+      "completedAt": "2026-12-01T22:47:08.392Z",
+      "lastUpdatedAt": "2026-12-01T22:47:08.392Z",
       "reminder": "Wait for cards to arrive",
       "dueDate": "2026-11-25",
       "checkIn": {
@@ -1366,6 +1366,12 @@
           "text": "Cards have arrived, need to collect",
           "at": "2026-11-19T00:07:23.319Z",
           "system": false
+        },
+        {
+          "id": "506f132d-8c98-4ebc-8396-29c43ead8afe",
+          "text": "Quest completed.",
+          "at": "2026-12-01T22:47:08.392Z",
+          "system": true
         }
       ],
       "current": false
