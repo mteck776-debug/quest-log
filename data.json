@@ -1233,11 +1233,11 @@
       "repeat": false,
       "person": "p-default",
       "status": "active",
-      "progress": 88,
+      "progress": 100,
       "cycles": 0,
       "createdAt": "2026-09-01T23:51:12.198Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-11-19T00:07:23.319Z",
+      "lastUpdatedAt": "2026-12-01T22:47:04.267Z",
       "reminder": "Wait for cards to arrive",
       "dueDate": "2026-11-25",
       "checkIn": {
@@ -1285,7 +1285,7 @@
         {
           "id": "c11976ce-4f34-4c42-b528-eccd825e5468",
           "text": "Check cards on arrival",
-          "done": false
+          "done": true
         }
       ],
       "notes": [
