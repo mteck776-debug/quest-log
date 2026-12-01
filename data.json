@@ -4740,7 +4740,7 @@
     },
     {
       "id": "3280c07c-42c7-4175-85ea-353e1de052c3",
-      "title": "Loader JSA for STS",
+      "title": "Exavator JSA for STS",
       "description": "Sam has asked me to send a draft JSA for the loader in smithfiel to Jarrod, Jamie and Leroy to look over",
       "tier": "major",
       "repeat": false,
@@ -4751,7 +4751,7 @@
       "cycles": 0,
       "createdAt": "2026-12-01T22:45:47.316Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-12-01T22:46:43.663Z",
+      "lastUpdatedAt": "2026-12-01T23:39:37.128Z",
       "reminder": "",
       "dueDate": "2026-12-09",
       "checkIn": {
