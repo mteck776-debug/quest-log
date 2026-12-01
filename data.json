@@ -4708,12 +4708,12 @@
       "repeat": false,
       "person": "d7fa4556-01d3-47b8-98d8-5e34de114c6f",
       "current": false,
-      "status": "active",
-      "progress": 0,
+      "status": "completed",
+      "progress": 100,
       "cycles": 0,
       "createdAt": "2026-11-19T00:06:56.244Z",
-      "completedAt": null,
-      "lastUpdatedAt": "2026-11-19T00:06:56.244Z",
+      "completedAt": "2026-12-01T22:50:16.428Z",
+      "lastUpdatedAt": "2026-12-01T22:50:16.428Z",
       "reminder": "",
       "dueDate": null,
       "checkIn": {
@@ -4728,6 +4728,12 @@
           "id": "4da6362e-fc0a-4c0f-a359-c95281dd9acd",
           "text": "Quest added to the log.",
           "at": "2026-11-19T00:06:56.244Z",
+          "system": true
+        },
+        {
+          "id": "b43866c8-2e12-45c5-a592-8d889cceee1d",
+          "text": "Quest completed.",
+          "at": "2026-12-01T22:50:16.428Z",
           "system": true
         }
       ]
