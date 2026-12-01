@@ -338,7 +338,7 @@
       "cycles": 0,
       "createdAt": "2026-09-01T22:40:01.444Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-10-26T22:47:54.421Z",
+      "lastUpdatedAt": "2026-12-01T22:49:44.859Z",
       "reminder": "Follow up with Sam if she wants me to still do anything for this",
       "dueDate": "2026-10-29",
       "checkIn": {
@@ -396,6 +396,12 @@
           "text": "Due date set to 29 Oct 2026.",
           "at": "2026-10-26T22:47:54.421Z",
           "system": true
+        },
+        {
+          "id": "15e7100e-2eb8-4eec-af07-bb413ed52f0c",
+          "text": "Sent to Sam since it isnt going anywhere",
+          "at": "2026-12-01T22:49:44.859Z",
+          "system": false
         }
       ],
       "current": false
