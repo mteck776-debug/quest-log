@@ -4727,6 +4727,38 @@
           "system": true
         }
       ]
+    },
+    {
+      "id": "3280c07c-42c7-4175-85ea-353e1de052c3",
+      "title": "Loader JSA for STS",
+      "description": "Sam has asked me to send a draft JSA for the loader in smithfiel to Jarrod, Jamie and Leroy to look over",
+      "tier": "major",
+      "repeat": false,
+      "person": "p-default",
+      "current": false,
+      "status": "active",
+      "progress": 0,
+      "cycles": 0,
+      "createdAt": "2026-12-01T22:45:47.316Z",
+      "completedAt": null,
+      "lastUpdatedAt": "2026-12-01T22:45:47.316Z",
+      "reminder": "",
+      "dueDate": null,
+      "checkIn": {
+        "cadence": "none",
+        "lastCheckIn": null
+      },
+      "restingUntil": null,
+      "links": [],
+      "subtasks": [],
+      "notes": [
+        {
+          "id": "3b0808df-cfd7-4638-8742-c18eb2839bcb",
+          "text": "Quest added to the log.",
+          "at": "2026-12-01T22:45:47.316Z",
+          "system": true
+        }
+      ]
     }
   ],
   "people": [
