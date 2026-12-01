@@ -4741,9 +4741,9 @@
       "cycles": 0,
       "createdAt": "2026-12-01T22:45:47.316Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-12-01T22:45:47.316Z",
+      "lastUpdatedAt": "2026-12-01T22:46:06.741Z",
       "reminder": "",
-      "dueDate": null,
+      "dueDate": "2026-12-09",
       "checkIn": {
         "cadence": "none",
         "lastCheckIn": null
@@ -4756,6 +4756,12 @@
           "id": "3b0808df-cfd7-4638-8742-c18eb2839bcb",
           "text": "Quest added to the log.",
           "at": "2026-12-01T22:45:47.316Z",
+          "system": true
+        },
+        {
+          "id": "a30ae628-1543-4186-8e61-b0487f2c5d14",
+          "text": "Due date set to 9 Dec 2026.",
+          "at": "2026-12-01T22:46:06.741Z",
           "system": true
         }
       ]
