@@ -4741,7 +4741,7 @@
       "cycles": 0,
       "createdAt": "2026-12-01T22:45:47.316Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-12-01T22:46:24.059Z",
+      "lastUpdatedAt": "2026-12-01T22:46:40.853Z",
       "reminder": "",
       "dueDate": "2026-12-09",
       "checkIn": {
@@ -4759,6 +4759,11 @@
         {
           "id": "bd9105a9-472f-4350-a2f1-b17bc19e8154",
           "text": "Send Draft to STS to reiview/Change",
+          "done": false
+        },
+        {
+          "id": "f2e6fc8d-161b-4a7c-bb2d-29ca71dd55d6",
+          "text": "Send signed copy to Sam and update doc register",
           "done": false
         }
       ],
