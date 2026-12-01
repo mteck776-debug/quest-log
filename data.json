@@ -4741,7 +4741,7 @@
       "cycles": 0,
       "createdAt": "2026-12-01T22:45:47.316Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-12-01T22:46:13.252Z",
+      "lastUpdatedAt": "2026-12-01T22:46:24.059Z",
       "reminder": "",
       "dueDate": "2026-12-09",
       "checkIn": {
@@ -4754,6 +4754,11 @@
         {
           "id": "aeb5bace-447a-4ae0-bc9c-790ed43fbbd1",
           "text": "Draft JSA",
+          "done": false
+        },
+        {
+          "id": "bd9105a9-472f-4350-a2f1-b17bc19e8154",
+          "text": "Send Draft to STS to reiview/Change",
           "done": false
         }
       ],
