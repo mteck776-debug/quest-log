@@ -4741,7 +4741,7 @@
       "cycles": 0,
       "createdAt": "2026-12-01T22:45:47.316Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-12-01T22:46:06.741Z",
+      "lastUpdatedAt": "2026-12-01T22:46:13.252Z",
       "reminder": "",
       "dueDate": "2026-12-09",
       "checkIn": {
@@ -4750,7 +4750,13 @@
       },
       "restingUntil": null,
       "links": [],
-      "subtasks": [],
+      "subtasks": [
+        {
+          "id": "aeb5bace-447a-4ae0-bc9c-790ed43fbbd1",
+          "text": "Draft JSA",
+          "done": false
+        }
+      ],
       "notes": [
         {
           "id": "3b0808df-cfd7-4638-8742-c18eb2839bcb",
