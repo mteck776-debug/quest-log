@@ -4794,12 +4794,12 @@
       "repeat": false,
       "person": "p-default",
       "current": false,
-      "status": "active",
+      "status": "completed",
       "progress": 100,
       "cycles": 0,
       "createdAt": "2026-12-01T22:45:47.316Z",
-      "completedAt": null,
-      "lastUpdatedAt": "2026-12-15T01:36:33.867Z",
+      "completedAt": "2026-12-15T01:36:36.534Z",
+      "lastUpdatedAt": "2026-12-15T01:36:36.534Z",
       "reminder": "",
       "dueDate": "2026-12-09",
       "checkIn": {
@@ -4836,6 +4836,12 @@
           "id": "a30ae628-1543-4186-8e61-b0487f2c5d14",
           "text": "Due date set to 9 Dec 2026.",
           "at": "2026-12-01T22:46:06.741Z",
+          "system": true
+        },
+        {
+          "id": "c3b81b8e-3d7b-49bf-9681-ff5e24a9db96",
+          "text": "Quest completed.",
+          "at": "2026-12-15T01:36:36.534Z",
           "system": true
         }
       ]
