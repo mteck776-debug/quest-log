@@ -4795,11 +4795,11 @@
       "person": "p-default",
       "current": false,
       "status": "active",
-      "progress": 67,
+      "progress": 100,
       "cycles": 0,
       "createdAt": "2026-12-01T22:45:47.316Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-12-01T23:39:37.128Z",
+      "lastUpdatedAt": "2026-12-15T01:36:33.867Z",
       "reminder": "",
       "dueDate": "2026-12-09",
       "checkIn": {
@@ -4822,7 +4822,7 @@
         {
           "id": "f2e6fc8d-161b-4a7c-bb2d-29ca71dd55d6",
           "text": "Send signed copy to Sam and update doc register",
-          "done": false
+          "done": true
         }
       ],
       "notes": [
