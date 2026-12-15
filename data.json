@@ -3551,17 +3551,17 @@
       "current": false,
       "status": "active",
       "progress": 0,
-      "cycles": 2,
+      "cycles": 3,
       "createdAt": "2026-09-29T03:59:49.667Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-11-12T22:13:49.205Z",
+      "lastUpdatedAt": "2026-12-15T01:37:52.819Z",
       "reminder": "Take samples",
-      "dueDate": "2026-12-06",
+      "dueDate": "2027-01-05",
       "checkIn": {
         "cadence": "monthly",
-        "lastCheckIn": "2026-12-05T14:00:00.000Z"
+        "lastCheckIn": "2027-01-04T14:00:00.000Z"
       },
-      "restingUntil": "2026-12-05T14:00:00.000Z",
+      "restingUntil": "2027-01-04T14:00:00.000Z",
       "links": [],
       "subtasks": [],
       "notes": [
@@ -3605,6 +3605,12 @@
           "id": "e2c69408-5855-4681-b300-42a36cfb36ac",
           "text": "Cycle 2 complete — resting until 6 Dec 2026 (due date rolled forward to match).",
           "at": "2026-11-12T22:13:49.205Z",
+          "system": true
+        },
+        {
+          "id": "4c9fc07d-3641-4b3e-8b6e-12b7e5c8442b",
+          "text": "Cycle 3 complete — resting until 5 Jan 2027 (due date rolled forward to match).",
+          "at": "2026-12-15T01:37:52.819Z",
           "system": true
         }
       ]
