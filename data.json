@@ -453,17 +453,17 @@
       "person": "p-default",
       "status": "active",
       "progress": 0,
-      "cycles": 6,
+      "cycles": 7,
       "createdAt": "2026-09-01T23:43:01.613Z",
       "completedAt": null,
-      "lastUpdatedAt": "2026-10-28T04:50:09.224Z",
+      "lastUpdatedAt": "2026-12-15T01:35:57.225Z",
       "reminder": "",
-      "dueDate": "2026-10-26",
+      "dueDate": "2026-11-02",
       "checkIn": {
         "cadence": "weekly",
-        "lastCheckIn": "2026-10-25T14:00:00.000Z"
+        "lastCheckIn": "2026-11-01T14:00:00.000Z"
       },
-      "restingUntil": "2026-10-25T14:00:00.000Z",
+      "restingUntil": "2026-11-01T14:00:00.000Z",
       "links": [],
       "subtasks": [],
       "notes": [
@@ -537,6 +537,12 @@
           "id": "0fc9ddb8-8865-48f6-b66d-8a66a6999327",
           "text": "Cycle 6 complete — resting until 26 Oct 2026 (due date rolled forward to match).",
           "at": "2026-10-28T04:50:09.224Z",
+          "system": true
+        },
+        {
+          "id": "57ebe817-7f56-409f-b608-ae1b2e27b0f2",
+          "text": "Cycle 7 complete — resting until 2 Nov 2026 (due date rolled forward to match).",
+          "at": "2026-12-15T01:35:57.225Z",
           "system": true
         }
       ],
