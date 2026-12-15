@@ -333,12 +333,12 @@
       "tier": "minor",
       "repeat": false,
       "person": "p-default",
-      "status": "active",
-      "progress": 0,
+      "status": "completed",
+      "progress": 100,
       "cycles": 0,
       "createdAt": "2026-09-01T22:40:01.444Z",
-      "completedAt": null,
-      "lastUpdatedAt": "2026-12-15T01:37:04.918Z",
+      "completedAt": "2026-12-15T01:37:07.773Z",
+      "lastUpdatedAt": "2026-12-15T01:37:07.773Z",
       "reminder": "Follow up with Sam if she wants me to still do anything for this",
       "dueDate": "2026-12-04",
       "checkIn": {
@@ -414,6 +414,12 @@
           "text": "Saved files in sharepoint, Word and PDF Versions",
           "at": "2026-12-15T01:37:04.918Z",
           "system": false
+        },
+        {
+          "id": "fbf75c67-0169-4f4c-8c3f-cc1b7eadaa5b",
+          "text": "Quest completed.",
+          "at": "2026-12-15T01:37:07.773Z",
+          "system": true
         }
       ],
       "current": false
